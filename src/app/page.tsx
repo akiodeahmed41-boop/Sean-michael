@@ -1,45 +1,70 @@
 import Link from "next/link";
+import Image from "next/image";
 import Hero from "./hero";
 import Album from "./album";
+export const metadata = {
+  title: "Wall Street veteran, founder, and writer",
+  description:
+    "The official site of Sean Michael Murphy: three decades in capital markets, entrepreneurship, and perspectives on leadership and life in Dallas.",
+};
+const chapters = [
+  [
+    "My journey",
+    "/story",
+    "chrysler-building-day",
+    "How a family connection to the New York Stock Exchange became a career of my own.",
+  ],
+  [
+    "Family & life",
+    "/personal",
+    "family-twins-nyc",
+    "After more than 30 years in Manhattan, our family found a new home in Dallas.",
+  ],
+  [
+    "Giving back",
+    "/giving",
+    "broadway-wall-street",
+    "Why I’m interested in the questions people ask at the start of a career.",
+  ],
+];
+
 export default function Page() {
   return (
     <>
       <Hero />
-      <div className="shell">
-        <section className="purpose-section">
-          <h2>A life of purpose and perspective.</h2>
-          <div className="purpose-grid">
-            <Link className="purpose-card" href="/story">
-              <span className="card-title">
-                My journey <span aria-hidden="true">→</span>
-              </span>
-              <span className="card-copy">
-                How a family connection to the New York Stock Exchange became a
-                career of my own.
-              </span>
+      <section className="chapters py-16 md:py-28">
+        <div className="shell">
+          <p className="eyebrow mb-5">Three chapters</p>
+          <h2 className="mb-12">
+            From New York <em>to Dallas.</em>
+          </h2>
+          {chapters.map(([title, href, photo, copy], i) => (
+            <Link
+              key={href}
+              href={href}
+              className="chapter group relative mt-5 grid overflow-hidden rounded-2xl md:sticky md:grid-cols-[36%_64%]"
+              style={{ top: 24 + i * 14 }}
+            >
+              <div className="flex flex-col items-start p-7 lg:p-12">
+                <span className="eyebrow">0{i + 1} / 03</span>
+                <h3 className="mt-6 text-4xl lg:text-5xl">{title}</h3>
+                <p className="card-copy">{copy}</p>
+                <span className="mt-auto pt-8 text-sm underline underline-offset-4">
+                  Read more ↗
+                </span>
+              </div>
+              <Image
+                src={"/assets/" + photo + ".png"}
+                alt=""
+                width={900}
+                height={660}
+                sizes="(min-width:768px) 55vw, 90vw"
+                className="h-full max-h-[62vh] w-full object-cover"
+              />
             </Link>
-            <Link className="purpose-card" href="/personal">
-              <span className="card-title">
-                Family &amp; life <span aria-hidden="true">→</span>
-              </span>
-              <span className="card-copy">
-                After more than 30 years in Manhattan, our family found a new
-                home in Dallas.
-              </span>
-            </Link>
-            <Link className="purpose-card" href="/giving">
-              <span className="card-title">
-                Giving back <span aria-hidden="true">→</span>
-              </span>
-              <span className="card-copy">
-                Why I’m interested in the questions people ask at the start of a
-                career.
-              </span>
-            </Link>
-          </div>
-        </section>
-      </div>
-
+          ))}
+        </div>
+      </section>
       <Album />
 
       <section className="home-perspectives">
@@ -66,6 +91,55 @@ export default function Page() {
           </div>
         </div>
       </section>
+      <Questions />
     </>
+  );
+}
+
+function Questions() {
+  return (
+    <section className="shell py-20 lg:py-32">
+      <h2 className="mb-12 text-center">
+        About <em>Sean Michael Murphy</em>
+      </h2>
+      <div className="mx-auto max-w-3xl">
+        <details className="group border-t border-current/20 py-6">
+          <summary className="flex cursor-pointer justify-between gap-5 text-xl">
+            What does Sean Michael Murphy do?
+            <span aria-hidden className="group-open:rotate-45">
+              +
+            </span>
+          </summary>
+          <p className="card-copy">
+            He is a Wall Street veteran, founder, and writer focused on capital
+            markets, entrepreneurship, and life sciences.
+          </p>
+        </details>
+        <details className="group border-t border-current/20 py-6">
+          <summary className="flex cursor-pointer justify-between gap-5 text-xl">
+            Where is Sean Michael Murphy based?
+            <span aria-hidden className="group-open:rotate-45">
+              +
+            </span>
+          </summary>
+          <p className="card-copy">
+            Sean Michael Murphy is based in Dallas, Texas, after more than 30
+            years living and working in Manhattan.
+          </p>
+        </details>
+        <details className="group border-t border-current/20 py-6">
+          <summary className="flex cursor-pointer justify-between gap-5 text-xl">
+            What topics does he write about?
+            <span aria-hidden className="group-open:rotate-45">
+              +
+            </span>
+          </summary>
+          <p className="card-copy">
+            His perspectives cover Wall Street, trust in business, leadership,
+            technology, and the changing geography of capital.
+          </p>
+        </details>
+      </div>
+    </section>
   );
 }

@@ -1,5 +1,9 @@
 import Link from "next/link";
-export const metadata = { title: "Giving back" };
+export const metadata = {
+  title: "Giving back through mentorship",
+  description:
+    "Sean Michael Murphy shares why mentorship and thoughtful questions matter at the start of a career.",
+};
 export default function Page() {
   return (
     <section className="page-view page-shell giving-page">

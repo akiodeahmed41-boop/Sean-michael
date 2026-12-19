@@ -66,6 +66,13 @@ export default function Header() {
             </Link>
           ))}
         </nav>
+        <Link
+          href="/connect"
+          className="cta ml-auto"
+          onClick={() => setOpen(false)}
+        >
+          Let’s talk
+        </Link>
         <button
           className="theme"
           onClick={toggle}

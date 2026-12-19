@@ -1,6 +1,16 @@
 import Link from "next/link";
 export const metadata = {
   title: "30 Years on Wall Street: What Hasn’t Changed",
+  description:
+    "Sean Michael Murphy reflects on three decades in capital markets and the enduring importance of trust, questions, and keeping promises.",
+  alternates: { canonical: "/article" },
+  openGraph: {
+    type: "article",
+    title: "30 Years on Wall Street: What Hasn’t Changed",
+    description:
+      "A reflection on trust, questions, and what remains constant after three decades in capital markets.",
+    authors: ["Sean Michael Murphy"],
+  },
 };
 export default function Page() {
   return (

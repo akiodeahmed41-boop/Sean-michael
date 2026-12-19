@@ -1,5 +1,9 @@
 import Link from "next/link";
-export const metadata = { title: "Connect" };
+export const metadata = {
+  title: "Connect with Sean Michael Murphy in Dallas",
+  description:
+    "Connect with Sean Michael Murphy on LinkedIn for conversations about capital markets, entrepreneurship, life sciences, and leadership.",
+};
 export default function Page() {
   return (
     <section className="page-view page-shell connect-page">

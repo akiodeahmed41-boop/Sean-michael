@@ -1,5 +1,9 @@
 import Link from "next/link";
-export const metadata = { title: "Life beyond Wall Street" };
+export const metadata = {
+  title: "Life beyond Wall Street: family and Dallas",
+  description:
+    "A personal look at Sean Michael Murphy’s move from Manhattan to Dallas, family life, and curiosity about science reaching patients.",
+};
 export default function Page() {
   return (
     <section className="page-view page-shell">

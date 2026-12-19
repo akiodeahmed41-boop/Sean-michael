@@ -1,5 +1,9 @@
 import Link from "next/link";
-export const metadata = { title: "My story" };
+export const metadata = {
+  title: "My story: from the New York Stock Exchange to MedAx Capital",
+  description:
+    "Sean Michael Murphy’s professional story, from earning a securities trading license at 19 to founding First Colonial Group and MedAx Capital.",
+};
 export default function Page() {
   return (
     <section className="page-view page-shell">
