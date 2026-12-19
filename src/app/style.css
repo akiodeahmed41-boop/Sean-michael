@@ -107,6 +107,12 @@
     letter-spacing: -0.035em;
     white-space: nowrap;
   }
+  .crest-mark {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+    border-radius: 4px;
+  }
   nav {
     margin-left: auto;
     gap: clamp(18px, 2.35vw, 40px);
@@ -192,8 +198,7 @@
     border: 0;
   }
   @media (max-width: 540px) {
-    .mast .cta,
-    .brand img {
+    .mast .cta {
       display: none;
     }
   }
@@ -432,6 +437,28 @@
     grid-template-columns: 35% 1fr;
     gap: 5%;
   }
+  .archive-feature {
+    display: grid;
+    grid-template-columns: 35% 1fr;
+    gap: 5%;
+    align-items: center;
+    margin: 38px 0;
+    padding: 30px 0;
+    border-block: 1px solid var(--line);
+  }
+  .archive-feature h2 {
+    margin-top: 10px;
+    font-size: clamp(30px, 3vw, 42px);
+  }
+  .archive-feature p:not(.eyebrow) {
+    margin: 10px 0 0;
+  }
+  .archive-actions {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex-wrap: wrap;
+  }
   .page-view .story-row p:not(.eyebrow) {
     margin: 0;
   }
@@ -549,6 +576,7 @@
     .purpose-grid,
     .story-row,
     .desk-row,
+    .archive-feature,
     .personal-columns,
     .giving-page,
     .connect-page,

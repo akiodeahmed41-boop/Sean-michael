@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     images: ["/assets/sean-murphy.png"],
   },
   robots: { index: true, follow: true },
-  icons: { icon: "/mark.svg" },
+  icons: { icon: "/assets/favicon.png" },
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

@@ -27,6 +27,29 @@ export default function Page() {
             license and began my career on Wall Street.
           </p>
         </article>
+        <aside className="archive-feature">
+          <div>
+            <p className="eyebrow">From the archive</p>
+            <h2>My mother and the NYSE</h2>
+            <p>
+              A piece of family history that sits at the beginning of my Wall
+              Street story.
+            </p>
+          </div>
+          <div className="archive-actions">
+            <a
+              className="cta"
+              href="/assets/mom-nyse.pdf"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Read the article ↗
+            </a>
+            <a className="text-link" href="/assets/mom-nyse.pdf" download>
+              Download PDF
+            </a>
+          </div>
+        </aside>
         <article className="story-row">
           <h2>Building a business</h2>
           <p>

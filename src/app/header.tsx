@@ -47,7 +47,13 @@ export default function Header() {
     >
       <div className="shell mast">
         <Link href="/" className="brand" onClick={() => setOpen(false)}>
-          <img src="/mark.svg" width="36" height="44" alt="" />
+          <img
+            src="/assets/favicon.png"
+            width="44"
+            height="44"
+            alt=""
+            className="crest-mark"
+          />
           Sean Michael Murphy
         </Link>
         <nav id="nav" className={open ? "open" : ""}>
