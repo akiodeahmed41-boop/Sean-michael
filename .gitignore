@@ -1,0 +1,11 @@
+node_modules/
+.next/
+node-v*-win-x64/
+node.zip
+preview.jpg
+*.log
+*.tsbuildinfo
+next-env.d.ts
+.env*
+
+.original/

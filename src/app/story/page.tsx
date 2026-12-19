@@ -1,0 +1,50 @@
+import Link from "next/link";
+export const metadata = { title: "My story" };
+export default function Page() {
+  return (
+    <section className="page-view page-shell">
+      <div className="page-intro">
+        <p className="eyebrow">
+          New York <span>/</span> Dallas
+        </p>
+        <h1>My story</h1>
+      </div>
+      <div
+        className="wide-photo photo new-york"
+        role="img"
+        aria-label="New York City skyline at night"
+      ></div>
+      <div className="story-rows">
+        <article className="story-row">
+          <h2>A family connection</h2>
+          <p>
+            In 1971, my mother worked on the floor of the New York Stock
+            Exchange. Years later, at 19, I earned my own securities trading
+            license and began my career on Wall Street.
+          </p>
+        </article>
+        <article className="story-row">
+          <h2>Building a business</h2>
+          <p>
+            I founded First Colonial Group, a boutique investment firm. After
+            exiting the business, I became a partner at a global investment
+            bank. My work included private placements, mergers and acquisitions.
+          </p>
+        </article>
+        <article className="story-row">
+          <h2>A new chapter</h2>
+          <p>
+            In 2021, I founded MedAx Capital. I’m particularly interested in how
+            scientists and entrepreneurs bring new ideas in medicine and
+            technology to market.
+          </p>
+        </article>
+      </div>
+      <div className="center-link">
+        <Link className="text-link" href="/personal">
+          Life beyond Wall Street <span aria-hidden="true">→</span>
+        </Link>
+      </div>
+    </section>
+  );
+}
