@@ -2,7 +2,7 @@
 import Image from "next/image";
 import { useRef, useState, useEffect } from "react";
 const photos = [
-  ["family-twins-nyc", "Herding twins in NYC"],
+  ["album-family", "Herding twins in NYC"],
   ["wedding-wall-street", "My wedding at Trinity Church, Wall Street"],
   ["chrysler-building-day", "The Chrysler Building"],
   ["chrysler-building-night", "The view from my office at Maxim Group"],
