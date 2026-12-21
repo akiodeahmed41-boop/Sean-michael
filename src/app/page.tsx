@@ -98,7 +98,7 @@ export default function Page() {
 
 function Questions() {
   return (
-    <section className="shell py-20 lg:py-32">
+    <section className="shell home-questions py-20 lg:py-32">
       <h2 className="mb-12 text-center">
         About <em>Sean Michael Murphy</em>
       </h2>

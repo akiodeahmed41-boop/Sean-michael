@@ -315,6 +315,9 @@
   .page-view {
     padding-block: clamp(60px, 7vw, 110px);
   }
+  .home-questions {
+    padding-top: clamp(28px, 4vw, 64px);
+  }
   .purpose-grid,
   .personal-columns {
     display: grid;
