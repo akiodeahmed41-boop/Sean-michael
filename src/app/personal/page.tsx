@@ -1,6 +1,21 @@
 import Link from "next/link";
 export const metadata = {
   alternates: { canonical: "/personal" },
+  openGraph: {
+    type: "website",
+    url: "/personal",
+    title: "Life beyond Wall Street: family and Dallas",
+    description:
+      "A personal look at Sean Michael Murphy's move from Manhattan to Dallas, family life, and curiosity about science reaching patients.",
+    images: [{ url: "/assets/family-twins-nyc.png", alt: "Family life in Dallas" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Life beyond Wall Street: family and Dallas",
+    description:
+      "A personal look at Sean Michael Murphy's move from Manhattan to Dallas, family life, and curiosity about science reaching patients.",
+    images: ["/assets/family-twins-nyc.png"],
+  },
   title: "Life beyond Wall Street: family and Dallas",
   description:
     "A personal look at Sean Michael Murphy’s move from Manhattan to Dallas, family life, and curiosity about science reaching patients.",

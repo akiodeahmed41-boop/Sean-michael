@@ -1,6 +1,21 @@
 import Link from "next/link";
 export const metadata = {
   alternates: { canonical: "/perspectives" },
+  openGraph: {
+    type: "website",
+    url: "/perspectives",
+    title: "Perspectives on capital markets, business, and leadership",
+    description:
+      "Essays by Sean Michael Murphy on Wall Street, entrepreneurship, fatherhood, technology, and the changing geography of capital.",
+    images: [{ url: "/assets/perspectives-wall-street.png", alt: "Wall Street" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Perspectives on capital markets, business, and leadership",
+    description:
+      "Essays by Sean Michael Murphy on Wall Street, entrepreneurship, fatherhood, technology, and the changing geography of capital.",
+    images: ["/assets/perspectives-wall-street.png"],
+  },
   title: "Perspectives on capital markets, business, and leadership",
   description:
     "Essays by Sean Michael Murphy on Wall Street, entrepreneurship, fatherhood, technology, and the changing geography of capital.",

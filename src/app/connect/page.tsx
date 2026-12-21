@@ -1,6 +1,21 @@
 import Link from "next/link";
 export const metadata = {
   alternates: { canonical: "/connect" },
+  openGraph: {
+    type: "website",
+    url: "/connect",
+    title: "Connect with Sean Michael Murphy in Dallas",
+    description:
+      "Connect with Sean Michael Murphy on LinkedIn for conversations about capital markets, entrepreneurship, life sciences, and leadership.",
+    images: [{ url: "/assets/sean-murphy.png", alt: "Sean Michael Murphy" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Connect with Sean Michael Murphy in Dallas",
+    description:
+      "Connect with Sean Michael Murphy on LinkedIn for conversations about capital markets, entrepreneurship, life sciences, and leadership.",
+    images: ["/assets/sean-murphy.png"],
+  },
   title: "Connect with Sean Michael Murphy in Dallas",
   description:
     "Connect with Sean Michael Murphy on LinkedIn for conversations about capital markets, entrepreneurship, life sciences, and leadership.",

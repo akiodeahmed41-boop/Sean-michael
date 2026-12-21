@@ -2,6 +2,21 @@ import Link from "next/link";
 import Image from "next/image";
 export const metadata = {
   alternates: { canonical: "/story" },
+  openGraph: {
+    type: "website",
+    url: "/story",
+    title: "My story: from the New York Stock Exchange to MedAx Capital",
+    description:
+      "Sean Michael Murphy's professional story, from earning a securities trading license at 19 to founding First Colonial Group and MedAx Capital.",
+    images: [{ url: "/assets/story-hero.png", alt: "New York skyline" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "My story: from the New York Stock Exchange to MedAx Capital",
+    description:
+      "Sean Michael Murphy's professional story, from earning a securities trading license at 19 to founding First Colonial Group and MedAx Capital.",
+    images: ["/assets/story-hero.png"],
+  },
   title: "My story: from the New York Stock Exchange to MedAx Capital",
   description:
     "Sean Michael Murphy’s professional story, from earning a securities trading license at 19 to founding First Colonial Group and MedAx Capital.",

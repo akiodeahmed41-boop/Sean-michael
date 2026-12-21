@@ -4,6 +4,21 @@ import Hero from "./hero";
 import Album from "./album";
 export const metadata = {
   alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    url: "/",
+    title: "Wall Street veteran, founder, and writer",
+    description:
+      "The official site of Sean Michael Murphy: three decades in capital markets, entrepreneurship, and perspectives on leadership and life in Dallas.",
+    images: [{ url: "/assets/sean-murphy.png", alt: "Sean Michael Murphy" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Wall Street veteran, founder, and writer",
+    description:
+      "The official site of Sean Michael Murphy: three decades in capital markets, entrepreneurship, and perspectives on leadership and life in Dallas.",
+    images: ["/assets/sean-murphy.png"],
+  },
   title: "Wall Street veteran, founder, and writer",
   description:
     "The official site of Sean Michael Murphy: three decades in capital markets, entrepreneurship, and perspectives on leadership and life in Dallas.",

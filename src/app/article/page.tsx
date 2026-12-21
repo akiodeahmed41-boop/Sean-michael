@@ -6,10 +6,19 @@ export const metadata = {
   alternates: { canonical: "/article" },
   openGraph: {
     type: "article",
+    url: "/article",
     title: "30 Years on Wall Street: What Hasn’t Changed",
     description:
       "A reflection on trust, questions, and what remains constant after three decades in capital markets.",
     authors: ["Sean Michael Murphy"],
+    images: [{ url: "/assets/perspectives-wall-street.png", alt: "Wall Street" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "30 Years on Wall Street: What Hasnâ€™t Changed",
+    description:
+      "A reflection on trust, questions, and what remains constant after three decades in capital markets.",
+    images: ["/assets/perspectives-wall-street.png"],
   },
 };
 export default function Page() {
