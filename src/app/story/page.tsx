@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 export const metadata = {
   title: "My story: from the New York Stock Exchange to MedAx Capital",
   description:
@@ -28,6 +29,12 @@ export default function Page() {
           </p>
         </article>
         <aside className="archive-feature">
+          <Image
+            src="/assets/mom-nyse.png"
+            alt="A newspaper clipping about the New York Stock Exchange"
+            width={204}
+            height={264}
+          />
           <div>
             <p className="eyebrow">From the archive</p>
             <h2>My mother and the NYSE</h2>

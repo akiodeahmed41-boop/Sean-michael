@@ -85,6 +85,25 @@ export default function Album() {
             </figure>
           ))}
         </div>
+        <article className="album-feature">
+          <Image
+            src="/assets/mom-nyse.png"
+            alt="A newspaper clipping about the New York Stock Exchange"
+            width={204}
+            height={264}
+          />
+          <div>
+            <p className="eyebrow">A family connection</p>
+            <h3>Before my Wall Street story, there was hers.</h3>
+            <p>
+              My mother worked on the floor of the New York Stock Exchange in
+              1971. The original clipping is part of our family archive.
+            </p>
+            <a className="text-link" href="/assets/mom-nyse.pdf" target="_blank" rel="noreferrer">
+              Read the full article <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
       </div>
     </section>
   );
