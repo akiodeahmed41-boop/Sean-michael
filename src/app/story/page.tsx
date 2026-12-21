@@ -16,7 +16,7 @@ export default function Page() {
         <h1>My story</h1>
       </div>
       <div
-        className="wide-photo photo new-york"
+        className="wide-photo photo story-hero-photo"
         role="img"
         aria-label="New York City skyline at night"
       ></div>

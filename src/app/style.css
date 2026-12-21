@@ -456,6 +456,9 @@
   .new-york {
     background-image: url(/assets/chrysler-building-night.png);
   }
+  .story-hero-photo {
+    background-image: url(/assets/my-story.png);
+  }
   .dallas {
     background-image: url(/assets/family-twins-nyc.png);
     background-position: center 38%;
