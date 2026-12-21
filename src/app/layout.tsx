@@ -28,7 +28,6 @@ export const metadata: Metadata = {
   authors: [{ name: "Sean Michael Murphy" }],
   creator: "Sean Michael Murphy",
   publisher: "Sean Michael Murphy",
-  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "en_US",

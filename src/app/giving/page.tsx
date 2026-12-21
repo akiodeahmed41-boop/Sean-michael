@@ -1,5 +1,6 @@
 import Link from "next/link";
 export const metadata = {
+  alternates: { canonical: "/giving" },
   title: "Giving back through mentorship",
   description:
     "Sean Michael Murphy shares why mentorship and thoughtful questions matter at the start of a career.",

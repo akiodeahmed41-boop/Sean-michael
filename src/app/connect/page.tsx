@@ -1,5 +1,6 @@
 import Link from "next/link";
 export const metadata = {
+  alternates: { canonical: "/connect" },
   title: "Connect with Sean Michael Murphy in Dallas",
   description:
     "Connect with Sean Michael Murphy on LinkedIn for conversations about capital markets, entrepreneurship, life sciences, and leadership.",

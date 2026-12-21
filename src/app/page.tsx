@@ -3,6 +3,7 @@ import Image from "next/image";
 import Hero from "./hero";
 import Album from "./album";
 export const metadata = {
+  alternates: { canonical: "/" },
   title: "Wall Street veteran, founder, and writer",
   description:
     "The official site of Sean Michael Murphy: three decades in capital markets, entrepreneurship, and perspectives on leadership and life in Dallas.",

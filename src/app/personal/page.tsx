@@ -1,5 +1,6 @@
 import Link from "next/link";
 export const metadata = {
+  alternates: { canonical: "/personal" },
   title: "Life beyond Wall Street: family and Dallas",
   description:
     "A personal look at Sean Michael Murphy’s move from Manhattan to Dallas, family life, and curiosity about science reaching patients.",

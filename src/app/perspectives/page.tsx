@@ -1,5 +1,6 @@
 import Link from "next/link";
 export const metadata = {
+  alternates: { canonical: "/perspectives" },
   title: "Perspectives on capital markets, business, and leadership",
   description:
     "Essays by Sean Michael Murphy on Wall Street, entrepreneurship, fatherhood, technology, and the changing geography of capital.",
