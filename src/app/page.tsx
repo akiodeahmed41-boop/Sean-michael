@@ -12,7 +12,7 @@ const chapters = [
   [
     "My journey",
     "/story",
-    "chrysler-building-day",
+    "my-story",
     "How a family connection to the New York Stock Exchange became a career of my own.",
   ],
   [
