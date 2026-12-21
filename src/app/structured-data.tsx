@@ -1,5 +1,7 @@
+import { SITE_URL } from "./site-url";
+
 export default function StructuredData() {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+  const siteUrl = SITE_URL;
   const person = {
     "@context": "https://schema.org",
     "@type": "Person",

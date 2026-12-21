@@ -25,7 +25,7 @@ export default function Page() {
           What Hasn’t Changed
         </h1>
         <p className="article-byline">
-          By Sean Michael Murphy <span>/</span> Draft for review
+          By Sean Michael Murphy
         </p>
         <div className="article-body">
           <p>

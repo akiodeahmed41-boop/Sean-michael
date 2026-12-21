@@ -2,6 +2,7 @@
 import Link from "next/link";
 import Header from "./header";
 import StructuredData from "./structured-data";
+import { SITE_URL } from "./site-url";
 import "@fontsource-variable/dm-sans/wght.css";
 import "@fontsource-variable/newsreader/wght.css";
 import "@fontsource-variable/newsreader/wght-italic.css";
@@ -14,9 +15,7 @@ export const metadata: Metadata = {
   },
   description:
     "Sean Michael Murphy is a Wall Street veteran, founder, and writer sharing perspectives on capital markets, entrepreneurship, leadership, and life in Dallas.",
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
-  ),
+  metadataBase: new URL(SITE_URL),
   keywords: [
     "Sean Michael Murphy",
     "Wall Street",
